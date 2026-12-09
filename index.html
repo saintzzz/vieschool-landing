@@ -267,6 +267,15 @@
   .pay .note { color:var(--muted); font-size:13px; margin-top:10px; }
   .pay .memo { font-family:ui-monospace, Menlo, Consolas, monospace; color:#FCD34D; font-weight:700; }
 
+  /* travel guides deep links */
+  .guides { position:relative; z-index:2; padding:44px 0 8px; }
+  .guides h2 { font-size:clamp(20px,2.8vw,28px); font-weight:800; letter-spacing:-.4px; margin-bottom:8px; }
+  .guides .g-sub { color:var(--muted); font-size:13.5px; margin-bottom:22px; }
+  .guides-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; }
+  .guides-grid a { display:block; padding:13px 16px; border-radius:12px; background:rgba(255,255,255,.03); border:1px solid var(--line); color:var(--txt); font-size:13.5px; text-decoration:none; transition:border-color .2s; }
+  .guides-grid a:hover { border-color:var(--gold); }
+  .guides-grid a span { display:block; color:var(--muted); font-size:11.5px; margin-top:4px; }
+
   /* footer */
   footer { position:relative; z-index:2; border-top:1px solid var(--line); padding:34px 0 44px; margin-top:30px; }
   .foot { display:flex; flex-direction:column; gap:10px; }
@@ -284,6 +293,7 @@
   @media (max-width:860px) {
     .products { grid-template-columns:1fr; }
     .why-grid { grid-template-columns:1fr; }
+    .guides-grid { grid-template-columns:1fr; }
     .pr-grid { grid-template-columns:1fr; }
     .pay { grid-template-columns:1fr; justify-items:center; text-align:center; }
     .pay .bank { justify-content:center; }
@@ -490,6 +500,25 @@
         <b>Triển khai nhanh, có người đồng hành</b>
         <p>Tạo tài khoản hàng loạt từ danh sách lớp, phiếu đăng nhập in sẵn cho từng em, kèm buổi hướng dẫn cho giáo viên. Trường lên sóng trong tuần, không cần phòng CNTT riêng.</p>
       </div>
+    </div>
+  </section>
+
+  <section class="guides">
+    <h2>Hướng dẫn du lịch sân bay Việt Nam</h2>
+    <p class="g-sub">Thư viện tiếng Anh từ VieSchool Fast Track - fast track, evisa, thủ tục nhập cảnh.</p>
+    <div class="guides-grid">
+      <a href="https://fasttrack.vieschool.com/vietnam-airport-fast-track-worth-it.html">Is fast track worth it?<span>Verdict + real wait-time data</span></a>
+      <a href="https://fasttrack.vieschool.com/vietnam-airport-fast-track-cost.html">Fast track cost guide<span>Prices per airport and tier</span></a>
+      <a href="https://fasttrack.vieschool.com/noi-bai-airport-fast-track.html">Noi Bai (HAN) fast track<span>Hanoi airport guide</span></a>
+      <a href="https://fasttrack.vieschool.com/tan-son-nhat-airport-fast-track.html">Tan Son Nhat (SGN) fast track<span>HCMC airport guide</span></a>
+      <a href="https://fasttrack.vieschool.com/da-nang-airport-fast-track.html">Da Nang (DAD) fast track<span>Central Vietnam guide</span></a>
+      <a href="https://fasttrack.vieschool.com/vietnam-immigration-wait-times.html">Immigration wait times<span>How long queues really take</span></a>
+      <a href="https://fasttrack.vieschool.com/vietnam-evisa-fast-track-guide.html">Evisa + fast track guide<span>Visa steps for arrivals</span></a>
+      <a href="https://fasttrack.vieschool.com/vietnam-evisa-processing-time.html">Evisa processing times<span>Real approval timelines</span></a>
+      <a href="https://fasttrack.vieschool.com/vietnam-airport-departure-fast-track.html">Departure fast track<span>Skip lines flying out</span></a>
+      <a href="https://fasttrack.vieschool.com/vietnam-airport-transit-fast-track.html">Transit fast track<span>Tight connections explained</span></a>
+      <a href="https://fasttrack.vieschool.com/vietnam-fast-track-companies.html">Fast track companies compared<span>Provider comparison</span></a>
+      <a href="https://fasttrack.vieschool.com/vietnam-airport-fast-track-tet.html">Tet peak-season guide<span>Holiday crowd strategy</span></a>
     </div>
   </section>
 </main>
